@@ -1,0 +1,78 @@
+
+{
+  "project_name": "Traditional Tamil Pongal Festival",
+  "output_type": "image",
+  "framework": "SCALE",
+  "S_subject": {
+    "main_subject": "Tamil woman",
+    "age": "35 years",
+    "gender": "Female",
+    "appearance": "Natural brown skin, braided black hair",
+    "traditional_attire": "Maroon cotton saree with mustard border",
+    "accessories": "Jasmine flowers, glass bangles and small bindi",
+    "expression": "Joyful and peaceful",
+    "supporting_subjects": [
+      "Two children wearing traditional Tamil attire"
+    ]
+  },
+  "C_composition": {
+    "shot_type": "Wide-angle environmental portrait",
+    "camera_angle": "Eye-level",
+    "camera_lens": "35mm",
+    "subject_position": "Center",
+    "foreground": "Traditional rice flour kolam",
+    "background": "Tamil village house with tiled roof",
+    "depth_of_field": "Moderate",
+    "aspect_ratio": "16:9"
+  },
+  "A_action": {
+    "primary_action": "Preparing sweet Pongal in a clay pot",
+    "secondary_action": "Children watching the overflowing Pongal",
+    "body_language": "Natural and joyful",
+    "environmental_movement": "Steam rising from the clay pot"
+  },
+  "L_location": {
+    "country": "India",
+    "state": "Tamil Nadu",
+    "place": "Thanjavur village",
+    "environment": "Traditional house courtyard",
+    "time_of_day": "Early morning",
+    "season": "January harvest season",
+    "cultural_elements": [
+      "Sugarcane stalks",
+      "Rice flour kolam",
+      "Clay cooking pot",
+      "Fresh turmeric plants",
+      "Traditional wood-fired stove"
+    ]
+  },
+  "E_esthetics": {
+    "visual_style": "Cinematic documentary photography",
+    "lighting": "Soft golden morning sunlight",
+    "color_palette": [
+      "Maroon",
+      "Mustard yellow",
+      "Earthy brown",
+      "Natural green"
+    ],
+    "mood": "Festive, warm and nostalgic",
+    "texture": "Natural fabric and realistic clay textures",
+    "realism": "Photorealistic",
+    "resolution": "4K"
+  },
+  "constraints": {
+    "cultural_authenticity": true,
+    "maintain_subject_consistency": true,
+    "avoid": [
+      "Modern kitchen appliances",
+      "Artificial decorations",
+      "Incorrect cultural elements",
+      "Distorted hands",
+      "Watermarks",
+      "Text overlays"
+    ]
+  },
+  "generation_settings": {
+    "seed": 12345
+  }
+}
